@@ -1,0 +1,87 @@
+Medium: Mevira Wortbildmarke (SVG-Logo)
+Urheber / Rechtseinhaber: Mevira GmbH (Eigenentwicklung)
+Quelle: Eigenentwicklung
+Lizenz: Alle Rechte vorbehalten (Copyright © 2026 Mevira GmbH)
+Einsatzort: Header (alle Seiten), About Us
+
+Medium: Sämtliche Website-Texte (Beschreibungen, Rechtstexte)
+Urheber: Mevira GmbH (Eigenverfassung)
+Quelle: Eigenverfassung
+Lizenz: Alle Rechte vorbehalten (Copyright © 2026 Mevira GmbH) 
+Einsatzort: Alle Seiten
+
+Hörmarke:
+hoermarke.wav: 
+Runtergeladen als 374575__sgossner__violin-section-spiccato-f3-vlnens_spic_g2_v2_rr2.wav 
+Urheber: sgossner
+Link: https://freesound.org/people/sgossner/sounds/374575/
+Lizenz: Creative Commons 0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Einsatzort: About Us - Präsentation der Hörmarke
+
+Schriftarten:
+Plus Jakarta Sans:
+Datei: PlusJakartaSans-VariableFont_wght.ttf
+Urheber / Rechtseinhaber: The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
+Quelle: https://fonts.google.com/specimen/Plus+Jakarta+Sans
+Lizenz: SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+Einsatzort: Fließtext
+
+JetBrains Mono: 
+Datei: JetBrainsMono-VariableFont_wght.ttf
+Urheber / Rechtseinhaber: The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+Quelle: https://fonts.google.com/specimen/JetBrains+Mono
+Lizenz: SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+Einsatzort: Logo, Überschriften
+
+
+Bilder:
+pexels1.jpg
+Runtergeladen als: pexels-charlss-gonzhu-433318654-15277956.jpg
+Urheber: Charlss GonzHu
+Quelle: https://www.pexels.com/photo/body-images-on-computer-screen-in-hospital-15277956/
+Lizenz: Pexels-Lizenz ([https://www.pexels.com/license/](https://www.pexels.com/license/)) – kostenlose kommerzielle Nutzung ohne zwingende Namensnennung gestattet
+Einsatzort: Startseite
+
+pexels2.jpg
+Runtergeladen als: pexels-olly-3791664.jpg
+Urheber: Andrea Piacquadio
+Quelle: https://www.pexels.com/photo/cheerful-senior-mother-and-adult-daughter-using-smartphone-together-3791664/
+Lizenz: Pexels-Lizenz ([https://www.pexels.com/license/](https://www.pexels.com/license/)) – kostenlose kommerzielle Nutzung ohne zwingende Namensnennung gestattet
+Einsatzort: Startseite
+
+pexels3.jpg
+Runtergeladen als: pexels-silverkblack-39192376.jpg
+Urheber: Vitaly Gariev
+Quelle: https://www.pexels.com/photo/female-doctor-analyzing-brain-scans-on-tablet-39192376/
+Lizenz: Pexels-Lizenz ([https://www.pexels.com/license/](https://www.pexels.com/license/)) – kostenlose kommerzielle Nutzung ohne zwingende Namensnennung gestattet
+Einsatzort: Aktuell nicht in Verwendung
+
+pexels4.jpg
+Runtergeladen als: pexels-stephentcandrews-9408875.jpg
+Urheber: Stephen Andrews
+Quelle: https://www.pexels.com/photo/shallow-focus-of-electric-fetal-monitoring-9408875/
+Lizenz: Pexels-Lizenz ([https://www.pexels.com/license/](https://www.pexels.com/license/)) – kostenlose kommerzielle Nutzung ohne zwingende Namensnennung gestattet
+Einsatzort: Aktuell nicht in Verwendung
+
+pexels5.jpg
+Runtergeladen als: pexels-tara-winstead-7723528.jpg
+Urheber: Tara Winstead
+Quelle: https://www.pexels.com/photo/a-black-laptop-and-a-black-stethoscope-7723528/
+Lizenz: Pexels-Lizenz ([https://www.pexels.com/license/](https://www.pexels.com/license/)) – kostenlose kommerzielle Nutzung ohne zwingende Namensnennung gestattet
+Einsatzort: Aktuell nicht in Verwendung
+
+Video: 
+
+pexels_vi1.mp4
+Runtergeladen als: 5030430-hd_1920_1080_30fps.mp4
+Urheber: Ivan S
+Quelle: https://www.pexels.com/video/close-up-view-of-a-person-using-a-laptop-5030430/
+Lizenz: Pexels-Lizenz ([https://www.pexels.com/license/](https://www.pexels.com/license/)) – kostenlose kommerzielle Nutzung ohne zwingende Namensnennung gestattet
+Einsatzort: Aktuell nicht in Verwendung
+
+pexels_vi2.mp4
+Runtergeladen als: 6130551-hd_1920_1080_30fps.mp4
+Urheber: RDNE Stock project
+Quelle: https://www.pexels.com/video/heart-rate-monitor-in-the-hospital-6130551/
+Lizenz: Pexels-Lizenz ([https://www.pexels.com/license/](https://www.pexels.com/license/)) – kostenlose kommerzielle Nutzung ohne zwingende Namensnennung gestattet
+Einsatzort: Startseite

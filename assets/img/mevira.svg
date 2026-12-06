@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" width="240" height="56" role="img" aria-labelledby="mevira-logo-title">
+  <title id="mevira-logo-title">Mevira Logo</title>
+  
+  <!-- Bildmarke: 4 modulare Daten-Bausteine (Negativraum bildet dezentes Plus) -->
+  <g fill="#033554">
+    <!-- Oben links -->
+    <rect x="4" y="8" width="16" height="16" rx="3" />
+    <!-- Unten links -->
+    <rect x="4" y="30" width="16" height="16" rx="3" />
+    <!-- Unten rechts -->
+    <rect x="26" y="30" width="16" height="16" rx="3" />
+    <!-- Oben rechts: leicht versetzt & hellerer Akzent = das fehlende Puzzlestück -->
+    <rect x="29" y="5" width="16" height="16" rx="3" transform="rotate(10 29 5)" fill="#69a4c9" />
+  </g>
+
+  <!-- Wortmarke -->
+  <text x="62" y="37" font-family="'JetBrains Mono', monospace" font-size="29" font-weight="700" letter-spacing="0.12em" fill="#033554">
+    Mevira
+  </text>
+</svg>
