@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mevira – Strukturierte Gesundheitsdaten-Analyse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" aria-label="Mevira Startseite">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" width="240" height="56" role="img" aria-labelledby="mevira-logo-title">
+            <title id="mevira-logo-title">Mevira Logo</title>
+  
+            <g fill="#033554">
+                <rect x="4" y="8" width="16" height="16" rx="3" />
+                <rect x="4" y="30" width="16" height="16" rx="3" />
+                <rect x="26" y="30" width="16" height="16" rx="3" />
+                <!-- up right -->
+                <rect x="29" y="5" width="16" height="16" rx="3" transform="rotate(10 29 5)" fill="#69a4c9" />
+            </g>
+
+            <text x="62" y="37" font-family="'JetBrains Mono', monospace" font-size="29" font-weight="700" letter-spacing="0.12em" fill="#033554">
+            Mevira
+             </text>
+        </svg>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="kontakt.html">Kontakt &amp; Impressum</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<main id="main-content">
+    <!-- scroll blend -->
+    <div class="hero-scroll-track" id="hero-track">
+        <section class="hero-full" aria-labelledby="hero-heading">
+        <video id="hero-video" class="hero-bg-video" autoplay muted loop playsinline poster="assets/img/pexels1.jpg" aria-hidden="true">
+            <source src="assets/video/pexels_vi2.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+            <h1 id="hero-heading" class="hero-title">Endlich Überblick.</h1>
+            <p class="hero-subtitle">
+            Mevira analysiert Labor-, Vital- und Schlafdaten automatisiert mittels Machine Learning. Für ein klares Gesamtbild statt einzelner Befunde.
+            </p>
+            <div class="hero-actions">
+            <a href="#produkte" class="btn">Tarife entdecken</a>
+            <a href="about.html" class="btn btn-light">Über Mevira</a>
+            </div>
+        </div>
+
+        <a href="#inhalt" class="scroll-down-btn" aria-label="Zum Hauptinhalt nach unten scrollen">
+            Mehr erfahren ↓
+        </a>
+
+        <button type="button" id="video-toggle" class="video-toggle" aria-pressed="false" aria-label="Hintergrundvideo pausieren">
+            Video pausieren
+        </button>
+
+        <div id="hero-fade" class="hero-fade" aria-hidden="true"></div>
+        </section>
+    </div>
+
+    <div id="inhalt" class="container">
+
+        <aside class="notice" aria-label="Wichtiger medizinischer Hinweis">
+        Hinweis: Die Analysen von Mevira ersetzen keine ärztliche Beratung oder Diagnose 
+        und enthalten keine Behandlungs- oder Medikamentenempfehlungen. Sie dienen ausschließlich als Grundlage 
+        für ein Gespräch mit medizinischem Personal.
+        </aside>
+
+        <section class="section" aria-labelledby="daten-heading">
+        <h2 id="daten-heading">Welche Daten Mevira verarbeitet</h2>
+        <div class="grid-2">
+            <div class="card">
+            <h3>Umfassende Möglichkeiten</h3>
+            <ul>
+                <li><strong>Blutwerte:</strong> Aus Laborbefunden</li>
+                <li><strong>Vitalwerte:</strong> Historischer Blutdruck, Puls und Sauerstoffsättigung</li>
+                <li><strong>Körperwerte:</strong> Körperfettanteil, Bauchumfang und BMI</li>
+                <li><strong>Harn- &amp; Darmwerte:</strong> Aus Urin- und Stuhlproben</li>
+                <li><strong>Schlafdaten:</strong> Aufzeichnungen aus Apps oder Schlaflaboren</li>
+            </ul>
+            <p> Die Analyse weißt darauf hin, sollten wichtige Werte fehlen oder die Datenmenge zu gering sein, um ein klares Bild erkennen zu können.</p>
+            </div>
+            <figure class="media-frame">
+            <img src="assets/img/pexels1.jpg" alt="Darstellung von Körper- und Gesundheitsdaten auf einem Computermonitor">
+            <figcaption>Zusammenhänge erkennen, die in Einzelbefunden unsichtbar bleiben.</figcaption>
+            </figure>
+        </div>
+        </section>
+
+        <section class="section" aria-labelledby="zielgruppe-heading">
+        <h2 id="zielgruppe-heading">Für wen wir Mevira entwickeln</h2>
+        <div class="grid-2">
+            <figure class="media-frame">
+            <img src="assets/img/pexels2.jpg" alt="Ältere Frau und erwachsene Tochter betrachten gemeinsam Daten auf einem Smartphone">
+            <figcaption>Auch bei umfangreichen Befundsammlungen immer den Überblick behalten.</figcaption>
+            </figure>
+            <div class="card">
+            <h3>Überblick statt Chaos</h3>
+            <p>
+                Mevira richtet sich an Menschen mit unspezifischen, schwer einzuordnenden Beschwerden sowie an 
+                alle, die über Jahre hinweg viele Gesundheitswerte angesammelt haben und nicht wissen, was damit eigentlich zu tun ist. 
+                Insbesondere ist unser Produkt auch an eine ältere Zielgruppe gerichtet, dem werden wir mit Übersichtlichkeit und Barrierefreiheit gerecht.
+            </p>
+            <p>
+                Unabhängig davon, welches Produkt erworben wurde, erhalten alle Kundinnen und Kunden Zugriff auf das Mevira-Dashboard,
+                in dem alle Daten und vergangenen Analysen übersichtlich dargestellt sind.
+            </p>
+            </div>
+        </div>
+        </section>
+
+        <section id="produkte" class="section" aria-labelledby="shop-heading">
+        <h2 id="shop-heading">Unsere Produkte</h2>
+        <div class="grid-2">
+            <article class="card pricing-card">
+            <h3>Einzelanalyse</h3>
+            <p class="price mono">89 € <span class="price-sub">einmalig (inkl. USt.)</span></p>
+            <p>Ideal für einen umfassenden Check Ihrer aktuellen Befunde und Gesundheit.</p>
+            <ul>
+                <li>Einmalige Übermittlung Ihrer Gesundheitsdaten</li>
+                <li>Vollständig automatisierte Auswertung</li>
+                <li>Hinweis bei fehlenden oder unzureichenden Daten</li>
+                <li>Dauerhafter Zugriff auf das persönliche Dashboard</li>
+            </ul>
+            <button type="button" class="btn order-btn" data-product="Einzelanalyse (89 € einmalig)">
+                Jetzt erwerben
+            </button>
+            </article>
+
+            <article class="card pricing-card pricing-featured">
+            <h3>Abonnement</h3>
+            <p class="price mono">29 € <span class="price-sub">/ Monat (inkl. USt., monatlich kündbar)</span></p>
+            <p>Für die laufende Beobachtung von Trends und langfristigen Veränderungen, sowie lückenlosem Monitoring.</p>
+            <ul>
+                <li>Laufende Übermittlung neuer Labor- und Vitalwerte</li>
+                <li>Monatliche aktualisierte Analyse (bei neuen Daten)</li>
+                <li>Langzeit-Verlauf &amp; Trendvergleich im Dashboard</li>
+                <li>Exportierbare Übersichten für Arzttermine</li>
+            </ul>
+            <button type="button" class="btn order-btn" data-product="Verlaufs-Abo (29 € / Monat)">
+                Abo abschließen
+            </button>
+            </article>
+        </div>
+        </section>
+    </div>
+</main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mevira GmbH, Wien. Alle Rechte vorbehalten.</p>
+      <ul class="footer-links">
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        <li><a href="quellen.html">Urheberrecht &amp; Quellen</a></li>
+        <li><a href="lizenz.html">Lizenz &amp; Haftung</a></li>
+        <li><a href="kontakt.html">Impressum &amp; Kontakt</a></li>
+      </ul>
+    </div>
+  </footer>
+
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie-Einstellungen" hidden>
+  <div class="container cookie-inner">
+    <p>
+      Wir verwenden technisch notwendige Cookies sowie (nach Einwilligung) Analyse-Tools. 
+      Details finden Sie in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.
+    </p>
+    <div class="cookie-actions">
+      <button type="button" id="cookie-necessary" class="btn btn-secondary">Nur notwendige</button>
+      <button type="button" id="cookie-accept" class="btn">Alle akzeptieren</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
